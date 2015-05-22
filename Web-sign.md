@@ -2,12 +2,14 @@
 * Contact: hsg@webconverger.com **Please** ask questions!
 * More information of the software can be found upon <https://webconverger.org/rpi2/>
 
+If you are interested, please get in touch as there is much to do!
+
 <img src=http://up.dabase.com/2015-05-22/image2.webp alt="Sign at door">
 <img src=http://up.dabase.com/2015-05-22/image1.webp alt="Close up">
 
 # Issues
 
-## Rpi+Arduino Door controller + Camera should be cleared up
+## (existing) Rpi+Arduino Door controller + Camera should be cleared up
 
 <http://up.dabase.com/2015-05-22/image.webp>
 
@@ -25,7 +27,7 @@ Hopefully people won't think it's a touch screen! :laughing:
 
 ## BUG: instantupdate API seems flaky
 
-Need debug this, hence configuration is in debug mode on IP 192.168.6.217.
+Need to debug this, hence configuration is in debug mode on IP 192.168.6.217.
 
 ## Password to configuration panel
 
@@ -39,7 +41,7 @@ Webconverger can be triggered to reload the page with **instantupdate**, but the
 
 ## Idea: Attach camera
 
-Could some please donate a Raspberry PI camera?
+Could someone please donate a Raspberry PI camera?
 
 ## Idea: Attach PIR sensor to automatically turn off the screen
 
