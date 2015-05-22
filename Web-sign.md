@@ -1,2 +1,23 @@
-Configuration: https://config.webconverger.com/client/hsg@webconverger.com
-Contact: hsg@webconverger.com
+* Configuration: https://config.webconverger.com/client/hsg@webconverger.com
+* Contact: hsg@webconverger.com
+
+<img src=http://up.dabase.com/2015-05-22/image2.webp alt="Sign at door">
+<img src=http://up.dabase.com/2015-05-22/image1.webp alt="Close up">
+
+# Issues
+
+## Rpi+Arduino Door controller + Camera should be cleared up
+
+<http://up.dabase.com/2015-05-22/image.webp>
+
+## Webconverger Rpi2 should be neatened up and secured
+
+Cables could be tied and double sided tape to better secure the screen
+
+## Screen needs to be cleaned
+
+Hopefully people won't think it's a touch screen
+
+## Web page could be improved for the sign
+
+Please help out if you can
