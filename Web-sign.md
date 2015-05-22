@@ -1,5 +1,6 @@
 * Configuration: https://config.webconverger.com/client/hsg@webconverger.com
-* Contact: hsg@webconverger.com
+* Contact: hsg@webconverger.com **Please** ask questions!
+* More information of the software can be found upon <https://webconverger.org/rpi2/>
 
 <img src=http://up.dabase.com/2015-05-22/image2.webp alt="Sign at door">
 <img src=http://up.dabase.com/2015-05-22/image1.webp alt="Close up">
