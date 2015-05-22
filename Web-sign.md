@@ -41,3 +41,7 @@ Could some please donate a Raspberry PI camera?
 ## Idea: Attach PIR sensor to automatically turn off the screen
 
 hendry: on it! ETA end of May
+
+## String cable to make it wired to the Internet
+
+Currently it's using a USB wireless dongle, which can be unreliable. Wired is best. Project would be run cable back from the front and establish a hub on the top of the lockers.
