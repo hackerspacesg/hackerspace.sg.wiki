@@ -15,11 +15,13 @@ I think I might have disconnected a wire whilst cleaning the dust up there from 
 
 ## Webconverger Rpi2 should be neatened up and secured
 
-Cables could be tied and double sided tape to better secure the screen
+Cables could be tied and double sided tape to better secure the screen.
+
+Any other suggestions?
 
 ## Screen needs to be cleaned
 
-Hopefully people won't think it's a touch screen
+Hopefully people won't think it's a touch screen! :laughing: 
 
 ## BUG: instantupdate API seems flaky
 
