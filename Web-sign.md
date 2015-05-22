@@ -29,6 +29,8 @@ Hopefully people won't think it's a touch screen! :laughing:
 
 Need to debug this, hence configuration is in debug mode on IP 192.168.6.217.
 
+That means changes to the configuration often can only be applied on powering it off and on. :cry: 
+
 ## Password to configuration panel
 
 Please ask hsg@webconverger.com
