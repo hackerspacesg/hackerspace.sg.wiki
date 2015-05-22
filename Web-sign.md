@@ -10,6 +10,8 @@
 
 <http://up.dabase.com/2015-05-22/image.webp>
 
+I think I might have disconnected a wire whilst cleaning the dust up there from the bread board. Maybe Mike can help?
+
 ## Webconverger Rpi2 should be neatened up and secured
 
 Cables could be tied and double sided tape to better secure the screen
@@ -18,6 +20,24 @@ Cables could be tied and double sided tape to better secure the screen
 
 Hopefully people won't think it's a touch screen
 
+## BUG: instantupdate API seems flaky
+
+Need debug this, hence configuration is in debug mode on IP 192.168.6.217.
+
+## Password to configuration panel
+
+Please ask hsg@webconverger.com
+
 ## Web page could be improved for the sign
 
-Please help out if you can
+Please help out if you can. The Web page needs to be scripted to update itself ideally.
+
+Webconverger can be triggered to reload the page with **instantupdate**, but there is a bug with that.
+
+## Idea: Attach camera
+
+Could some please donate a Raspberry PI camera?
+
+## Idea: Attach PIR sensor to automatically turn off the screen
+
+hendry: on it! ETA end of May
