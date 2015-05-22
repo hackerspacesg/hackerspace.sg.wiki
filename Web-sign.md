@@ -47,6 +47,8 @@ Could someone please donate a Raspberry PI camera?
 
 hendry: on it! ETA end of May
 
+In the meantime the red illuminated button on the bottom right of the screen turns it off.
+
 ## String cable to make it wired to the Internet
 
 Currently it's using a USB wireless dongle, which can be unreliable. Wired is best. Project would be run cable back from the front and establish a hub on the top of the lockers.
