@@ -27,7 +27,7 @@ Hopefully people won't think it's a touch screen! :laughing:
 
 ## BUG: instantupdate API seems flaky
 
-Need to debug this, hence configuration is in debug mode on IP 192.168.6.217.
+Need to debug this, hence configuration is in debug mode on IP 192.168.6.218.
 
 That means changes to the configuration often can only be applied on powering it off and on. :cry: 
 
@@ -45,12 +45,6 @@ Webconverger can be triggered to reload the page with **instantupdate**, but the
 
 Could someone please donate a Raspberry PI camera?
 
-## Idea: Attach PIR sensor to automatically turn off the screen
-
-hendry: on it! ETA end of May
-
-In the meantime the red illuminated button on the bottom right of the screen turns it off.
-
-## String cable to make it wired to the Internet
+## Nice to have: String cable to make it wired to the Internet
 
 Currently it's using a USB wireless dongle, which can be unreliable. Wired is best. Project would be run cable back from the front and establish a hub on the top of the lockers.
